@@ -136,6 +136,7 @@ let members: { [key: string]: MemberInfo } = {
     "SeungwanJin": {
         "name": "Seungwan Jin",
         "role": "Post Doctoral Researcher",
+        "homepage": "https://seun9wanjin.github.io/",
         "google_scholar": "https://scholar.google.com/citations?user=OYYoqS0AAAAJ&hl=en&oi=ao",
         "email": "seungwan@kse.kaist.ac.kr",
         "research_interests": [
