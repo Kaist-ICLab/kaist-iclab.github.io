@@ -5,7 +5,7 @@ interface ImageInfo {
 
 const galleries: ImageInfo[] = [
     {
-        path: "/galleries/2026-Ubicomp-2.jpg",
+        path: "/galleries/2026-Ubicomp-2.JPG",
         name: "2026 Ubicomp - People's Choice Student Challenge Award"
     },
     {
