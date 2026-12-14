@@ -13,6 +13,10 @@ const galleries: ImageInfo[] = [
         name: "2026 Ubicomp Conference"
     },
     {
+        path: "/galleries/2026-birthday-celebration.jpg",
+        name: "2026 Birthday Celebration"
+    },
+    {
         path: "/galleries/2026-teachersday-all.jpg",
         name: "2026 Teachers' Day"
     },
